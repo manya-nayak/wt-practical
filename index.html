@@ -3,33 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Electricity Bill Calculator</title>
-    <link rel="stylesheet" href="style.css">
+    <title>My JavaScript Practice</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin:0; font-family: Arial, sans-serif; background:#f1f5f9; color:#1e293b; }
+        header { background:linear-gradient(135deg,#4f46e5,#7c3aed); color:#fff; padding:40px 20px; text-align:center; }
+        header h1 { margin:0 0 8px; }
+        main { max-width:1000px; margin:auto; padding:24px 16px; }
+        h2 { color:#4f46e5; margin:32px 0 12px; }
+        .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; }
+        .card { display:block; background:#fff; padding:16px; border-radius:12px; text-decoration:none; color:inherit;
+                box-shadow:0 1px 4px rgba(0,0,0,.12); border-top:4px solid #7c3aed; }
+        .card:hover { transform:translateY(-3px); box-shadow:0 6px 14px rgba(0,0,0,.18); }
+        .card b { display:block; margin-bottom:4px; }
+        .card span { font-size:.85rem; color:#64748b; }
+        .big { border-top-color:#ec4899; }
+        footer { text-align:center; color:#64748b; padding:24px; }
+    </style>
 </head>
 <body>
-    <p class="back"><a href="../index.html">&larr; Back to all programs</a></p>
+    <header>
+        <h1>JavaScript Practice Programs</h1>
+        <p>Web Technology Lab &middot; click any program to see it run</p>
+    </header>
 
-    <div class="calculator">
-        <h1>⚡ Electricity Bill Calculator</h1>
-
-        <label for="customerName">Customer Name</label>
-        <input type="text" id="customerName" placeholder="Enter customer name">
-
-        <label for="units">Units Consumed</label>
-        <input type="number" id="units" placeholder="Enter units consumed" min="0">
-
-        <button onclick="calculateBill()">Calculate Bill</button>
-
-        <p id="error"></p>
-
-        <div class="result" id="result">
-            <h2>Bill Details</h2>
-            <p><strong>Customer Name:</strong> <span id="displayName"></span></p>
-            <p><strong>Units Consumed:</strong> <span id="displayUnits"></span></p>
-            <p><strong>Final Bill Amount:</strong> <span id="billAmount"></span></p>
+    <main>
+        <h2>Mini projects</h2>
+        <div class="grid">
+            <a class="card big" href="electricity.html"><b>⚡ Electricity Bill Calculator</b><span>Functions, validation, slab pricing</span></a>
+            <a class="card big" href="movie.html"><b>🎬 Movie Ticket Booking</b><span>Arrays, objects, events, DOM</span></a>
         </div>
-    </div>
 
-    <script src="script.js"></script>
+        <h2>Basics</h2>
+        <div class="grid">
+            <a class="card" href="p01-intro.html"><b>Introduction</b><span>console.log and document.write</span></a>
+            <a class="card" href="p02-variables.html"><b>Variables &amp; prompt</b><span>let, prompt, alert</span></a>
+            <a class="card" href="p03-confirm.html"><b>Click confirmation</b><span>confirm() dialog</span></a>
+            <a class="card" href="p04-arithmetic.html"><b>Arithmetic operations</b><span>Add, subtract, multiply, divide</span></a>
+            <a class="card" href="p05-prime.html"><b>Prime number checker</b><span>Loops and conditions</span></a>
+            <a class="card" href="p06-gcd.html"><b>GCD</b><span>Greatest common divisor</span></a>
+            <a class="card" href="p07-arrays.html"><b>Arrays</b><span>push and loops</span></a>
+            <a class="card" href="p08-string.html"><b>String methods</b><span>length, substring, case</span></a>
+        </div>
+
+        <h2>DOM &amp; events</h2>
+        <div class="grid">
+            <a class="card" href="p09-getelementbyid.html"><b>getElementById</b><span>Change text</span></a>
+            <a class="card" href="p10-dom-properties.html"><b>DOM properties</b><span>innerHTML and style</span></a>
+            <a class="card" href="p11-tagname-radio.html"><b>getElementsByTagName</b><span>Read radio buttons</span></a>
+            <a class="card" href="p12-classname.html"><b>getElementsByClassName</b><span>Highlight courses</span></a>
+            <a class="card" href="p13-tagname-highlight.html"><b>Highlight page</b><span>Style many elements</span></a>
+            <a class="card" href="p14-queryselector.html"><b>querySelector</b><span>Modern selectors</span></a>
+            <a class="card" href="p15-classlist.html"><b>classList</b><span>Toggle a CSS class</span></a>
+            <a class="card" href="p16-create-remove.html"><b>Create &amp; remove elements</b><span>createElement, removeChild</span></a>
+            <a class="card" href="p17-signup-validation.html"><b>Sign-up validation</b><span>Form validation</span></a>
+            <a class="card" href="p18-addeventlistener.html"><b>addEventListener</b><span>Event handling</span></a>
+            <a class="card" href="p19-clock.html"><b>Digital clock</b><span>setInterval and Date</span></a>
+        </div>
+    </main>
+
+    <footer>&copy; 2026 [Your Name]</footer>
 </body>
 </html>

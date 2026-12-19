@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <title>Prime Number Checker</title>
+        <script type="text/javascript">
+            var n,r;
+            function primeNo()
+            {
+                n=document.myform.n1.value;
+                n=parseInt(n);
+                var isPrime = true;
+
+                if (n <= 1) {
+                    isPrime = false;
+                } else {
+                    for (var i = 2; i <= Math.sqrt(n); i++) {
+                        if (n % i === 0) {
+                            isPrime = false;
+                            break;
+                        }
+                    }
+                }
+
+                if (isPrime) {
+                    document.myform.result.value = n + " is a prime number.";
+                } else {
+                    document.myform.result.value = n + " is not a prime number.";
+                }
+            }
+            </script>
+        </head>
+    <body>
+<p style="font-family:sans-serif"><a href="index.html">&larr; Back to all programs</a></p>
+
+        <form name="myform">
+            <h1 align="center">Prime Number Checker</h1>
+            <hr color="red">
+            <center><u>Enter a number in each field:</u><br><br>
+                Number: <input type="text" name="n1" value=""><br><br>
+                <input type="button" value="Check Prime" onclick="primeNo()"><br><br>
+                <font color="Olive">Result:
+                <input type="text" name="result" value="">
+                </font>
+            </center>
+        </form>
+        </body>         
+</html>

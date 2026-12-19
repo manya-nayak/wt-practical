@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+
+</head>
+<body>
+<p style="font-family:sans-serif"><a href="index.html">&larr; Back to all programs</a></p>
+
+    <h1 id="clock"></h1>
+
+    <script>
+        function updateClock() 
+    {
+            let now = new Date();
+            document.getElementById("clock").innerText = now.toLocaleTimeString([],{hour12: false});
+    }
+        setInterval(updateClock, 1000);
+        updateClock(); // Initial call to display clock immediately
+    </script>
+</body>
+</html>

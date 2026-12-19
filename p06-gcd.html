@@ -1,0 +1,55 @@
+<html>
+<head>
+    <title>Greatest Common Divisor</title>
+
+    <script type="text/javascript">
+        function gcd() {
+            var a = parseInt(document.myform.n1.value);
+            var b = parseInt(document.myform.n2.value);
+
+            if (isNaN(a) || isNaN(b)) {
+                document.myform.result.value = "Enter valid numbers";
+                return;
+            }
+
+            a = Math.abs(a);
+            b = Math.abs(b);
+
+            while (b !== 0) {
+                var remainder = a % b;
+                a = b;
+                b = remainder;
+            }
+
+            document.myform.result.value = a;
+        }
+    </script>
+</head>
+
+<body>
+<p style="font-family:sans-serif"><a href="index.html">&larr; Back to all programs</a></p>
+
+    <form name="myform">
+        <h1 align="center">Greatest Common Divisor</h1>
+        <hr color="red">
+
+        <center>
+            <u>Enter two numbers:</u><br><br>
+
+            Number 1:
+            <input type="text" name="n1"><br><br>
+
+            Number 2:
+            <input type="text" name="n2"><br><br>
+
+            <input type="button" value="Find GCD" onclick="gcd()"><br><br>
+
+            <font color="Olive">
+                Result:
+                <input type="text" name="result" readonly>
+            </font>
+        </center>
+    </form>
+</body>
+</html>
+````

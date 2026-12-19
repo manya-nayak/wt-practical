@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create And Remove Elements</title>
+</head>
+<body>
+<p style="font-family:sans-serif"><a href="index.html">&larr; Back to all programs</a></p>
+
+    <h1>Technology List</h1>
+    <ul id="technologyList">
+        <li>HTML</li>
+        <li>CSS</li>
+    </ul>
+    <button onclick="addTechnology()">Add Technology</button>
+    <button onclick="removeTechnology()">Remove Last</button>
+
+    <script>
+    function addTechnology()
+    {
+        let item=document.createElement("Li");
+        item.textContent="JavaScript";
+        document.getElementById("technologyList").appendChild(item);
+    }
+
+    function removeTechnology()
+    {
+        let list=document.getElementById("technologyList");
+        if(list.lastElementChild)
+    {
+        list.removeChild(list.lastElementChild);
+    }
+    }
+
+    </script>
+    
+</body>
+</html>

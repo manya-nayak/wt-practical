@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class List</title>
+    <style>
+        .highlight {
+            background-color: rgb(100, 230, 235);
+            color:chocolate;
+            font-weight:bold;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+<p style="font-family:sans-serif"><a href="index.html">&larr; Back to all programs</a></p>
+
+    <p id="message">WT LAB</p>
+    <button onclick="highlight()">Toggle Highlight</button>
+
+    <script>
+        function highlight()
+        {
+            let message = document.getElementById("message").classList.toggle("highlight");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<html lang="en">
+    <head>
+        <title>Query Selector</title>
+    </head>
+    <body>
+<p style="font-family:sans-serif"><a href="index.html">&larr; Back to all programs</a></p>
+
+        <h1 id="title">Modern DOM Selectors</h1>
+        <p class="course">HTML</p>
+        <p class="course">JavaScript</p>
+        <p class="course">CSS</p>
+        <button onclick="changeCourses()">Change</button>
+
+        <script>
+            function changeCourses()
+            {
+               document.querySelector("#title").style.color="brown";
+               let courses = document.querySelectorAll(".course");
+                courses.forEach(function(course)
+                {
+                    course.style.color="lightgreen";
+                });
+            }
+        </script>
+        </body>
+</html>

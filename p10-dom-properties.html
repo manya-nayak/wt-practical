@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Properties</title>
+</head>
+<body>
+<p style="font-family:sans-serif"><a href="index.html">&larr; Back to all programs</a></p>
+
+    <h1>DOM Properties</h1>
+    <input type="text" id="studentName" placeholder="Enter your Name">
+    <button onclick="displayName()">Display</button>
+    <p id="output">waiting for input...</p>
+
+    <script>
+        function displayName()
+        {
+            let name=document.getElementById("studentName").value;
+            let output=document.getElementById("output");
+            output.innerHTML="<b>Welcome "+name+"</b>";
+            output.style.color="red";
+        }
+    </script>
+</body>
+</html>

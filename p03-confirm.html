@@ -1,0 +1,26 @@
+<html>
+    <head>
+        <script>
+            function getConfirmation() 
+            {
+                var retVal = confirm("Do you want to continue?");
+                if( retVal == true ) 
+                {
+                    document.write ("User wants to continue!");
+                    return true;
+                } else 
+                {
+                    document.write ("User does not want to continue!");
+                    return false;
+                }
+            }
+
+        </script>
+    </head>
+    <body>
+<p style="font-family:sans-serif"><a href="index.html">&larr; Back to all programs</a></p>
+
+        <h1>WT LAB</h1>
+        <button onclick="getConfirmation()">Click Here</button>
+        </body>
+</html>
